@@ -1,7 +1,7 @@
 ///usr/bin/env jbang "$0" "$@" ; exit $?
 //DEPS org.hibernate.tool:hibernate-tools-orm:7.0.0.Beta1
 //DEPS info.picocli:picocli:4.7.6
-////DEPS org.postgresql:postgresql:42.6.0
+////DEPS org.postgresql:postgresql:42.7.15
 //JAVA 17+
 
 import java.io.File;
